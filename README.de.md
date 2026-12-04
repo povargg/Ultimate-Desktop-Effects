@@ -4,18 +4,16 @@
 
 ## Kurzbeschreibung
 
-Die App wurde entwickelt, um den Desktop ein wenig zu verschönern und für
-die passende Stimmung zu sorgen. Du kannst die Effekte auf dein
-Hintergrundbild oder auf den jeweiligen Anlass abstimmen.
-
-Es gibt vier Effekte, die du nach deinen Wünschen einstellen kannst. Das
-sind Schnee, Regen, fallende Blätter und Halloween-Dekorationen. Bei jedem
-Effekt wird simuliert, wie die Partikel fallen und sich auf den
-Fensteroberkanten und der Taskleiste sammeln. Diese Ansammlungen kannst
-du mit dem Mauszeiger wegfegen. :)
-
-Viel Spaß damit! Eine ausführlichere Beschreibung und Beispiele findest
-du weiter unten.
+Die Anwendung wurde dafür entwickelt, den Desktop ein wenig zu verschönern
+und passend zum Hintergrundbild oder zu beliebigen anderen Umständen die
+gewünschte Stimmung zu erzeugen. Tatsächlich gibt es in der Anwendung 4
+Effekte, die man sehr flexibel an die eigenen Wünsche anpassen kann. Das
+sind Schnee, Regen, fallendes Laub und Halloween-Dekorationen. Bei jeder
+Effektart gibt es eine Physiksimulation für das Fallen und Ansammeln oben
+auf den Fenstern und auf der Taskleiste. Jeden der Effekte kann man mit dem
+Mauszeiger abschütteln, wenn er sich angesammelt hat :). Ich wünsche allen
+viel Spaß bei der Nutzung! Eine detailliertere Beschreibung und Beispiele
+findet man weiter unten.
 
 ## Änderungen in 1.0.5
 
@@ -73,10 +71,10 @@ Effekt. Nach einem Programmneustart bauen sich die Ansammlungen neu auf.
 
 | Effekt | Beschreibung des Effekts |
 | --- | --- |
-| Schnee, ursprünglich LayerSnow / „SnowLayer“ | Der Schnee fällt recht langsam und reagiert stark auf Wind und Cursorbewegungen. Die Flocken haben unterschiedliche Formen, damit der Schneefall abwechslungsreich bleibt. Der Schnee sammelt sich zu unregelmäßigen Wehen, und es sieht schön aus, wenn er von den Fenstern herabrieselt. |
-| Regen | Für die Regensimulation gibt es verschiedene Einstellungen. Die Tropfen fallen schneller als Schneeflocken und spritzen beim Auftreffen anders auseinander. Du kannst Blitze einschalten, die den Bildschirm erhellen und den Regen wie einen Wolkenbruch wirken lassen. |
-| Blätter | Der Effekt vermittelt das Gefühl, von einer Windböe überrascht zu werden, etwa unter einer blühenden japanischen Zierkirsche, unter einem gewöhnlichen Baum im Sommer oder bei einem Spaziergang durch den Herbstwald. Die Blätter sammeln sich zu dichten Haufen, die du mit dem Mauszeiger nach Herzenslust auseinanderkicken kannst! |
-| Halloween | Dieser Modus wurde eigens für Halloween entwickelt, um die besondere Stimmung des Festes einzufangen. Die vertrauten Motive sind alle dabei. Süßigkeiten fallen vom Himmel, und Spinnen können sich an Fäden abseilen. Wenn du keine Spinnen magst, kannst du ihren Faden per Mausklick durchtrennen oder die Spinnen ganz abschalten. |
+| Schnee, ursprünglich LayerSnow / „SnowLayer“ | Der Schnee fällt ziemlich langsam, Wind und Bewegungen des Mauszeigers wirken sich stark auf ihn aus, und die Schneeflocken sind unterschiedlich geformt, damit es nicht so langweilig ist. Der Schnee sammelt sich zu ungleichmäßigen Schneewehen und fällt schön von den Fenstern herunter. |
+| Regen | Eine Regensimulation mit verschiedenen Einstellungen. Die Tropfen spritzen nicht so wie der Schnee und haben eine kürzere Fallzeit. Außerdem kann man Blitze einschalten, die den Eindruck eines Wolkenbruchs erzeugen und den Bildschirm erhellen. |
+| Blätter | Der Effekt lässt einen die Atmosphäre nachempfinden, wenn man bei einer Windböe unter einem Baum steht, sei es unter einer Sakura, unter einem gewöhnlichen Baum im Sommer oder bei einer Wanderung in einen herbstlichen Wald. Die Blätter sammeln sich zu dichten Haufen, die man mit dem Mauszeiger zum Spaß herumkicken kann! |
+| Halloween | Der Modus wurde speziell für Halloween gemacht, um eine besondere Atmosphäre zu schaffen. Deshalb sind alle wesentlichen Elemente dabei — Süßigkeiten fallen vom Himmel, und auch Spinnen können sich sogar abseilen. Falls man keine Spinnen mag, kann man ihren Faden per Mausklick durchtrennen oder sie ganz abschalten. |
 
 Die bisherigen Funktionen für vor/hinter Fenstern, Fenster- und Taskleistenansammlungen, Mauswind, Wegfegen mit dem Cursor, Abschütteln, Vollbildpause, Deckkraft und Bildrate bleiben beim jeweiligen Effekt erhalten. Nur Halloween wertet Fadentreffer aus. Unsichtbare oder durch Vordergrundfenster verdeckte Fäden sind nicht anklickbar. Normale Klicks werden weitergereicht; ein erfolgreicher Schnitt verbraucht den betreffenden Linksklick.
 
@@ -130,9 +128,9 @@ Die Windows-EXE wurde erfolgreich ohne Compilerwarnungen erstellt. In der verfü
 
 Das Windows-Overlay und der ursprüngliche Schneeeffekt stammen aus
 [LayerSnow](https://github.com/flipkips/desktop-snow-overlay) von [flipkips](https://github.com/flipkips).
-Ich habe die übrigen drei Effekte entwickelt, Tests und Simulationen
-durchgeführt, die wichtigsten Fehler behoben und die Leistung der App
-optimiert. Außerdem habe ich alle vier Effekte in einer App vereint.
+Die drei übrigen Effekte wurden von mir entwickelt, Tests und Simulationen
+durchgeführt, die wichtigsten Bugs behoben und die Optimierung verbessert.
+Außerdem habe ich alle vier Effekte in einer Anwendung zusammengeführt.
 
 - [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md): gemeinsamer Host, Effektwechsel, Profile und Ressourcennutzung.
 - [docs/VALIDIERUNG.md](docs/VALIDIERUNG.md): Prüffälle, Leistungswerte und Grenzen.

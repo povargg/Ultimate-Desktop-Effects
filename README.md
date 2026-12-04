@@ -18,11 +18,7 @@ Created by **[povargg](https://github.com/povargg)**, building on **[flipkips’
 
 ## Brief description
 
-This app was made to dress up your desktop a little and set the right mood. You can match the effects to your wallpaper or pick one to suit the occasion.
-
-You can fine-tune four effects to your liking. Choose from snow, rain, falling leaves, and Halloween decorations. All four effects simulate how particles fall and collect along the top edges of windows and on the taskbar. You can shake those piles loose with the mouse cursor. :)
-
-Have fun! See below for more details and examples.
+The application was created in order to spruce up the desktop a little and set the right mood according to the wallpaper or any other circumstances. In fact, the application has 4 effects that can be customized very flexibly to your liking. These are snow, rain, falling leaves, and Halloween decorations. Each type of effect has physics for falling and accumulating on top of windows and on the taskbar. Any of the effects can be shaken off with the cursor once it has accumulated :). I wish everyone a fun time using it! A more detailed description and examples can be found below.
 
 | Snow | Rain |
 | :---: | :---: |
@@ -36,10 +32,10 @@ Have fun! See below for more details and examples.
 
 | Effect | Effect description |
 | --- | --- |
-| **Snow** | Snow falls fairly slowly, and the wind and cursor movement have a strong effect on it. The snowflakes come in different shapes to give the snowfall some variety. Snow gathers in uneven drifts and cascades beautifully down from windows. |
-| **Rain** | The rain simulation has several settings. Drops fall faster than snowflakes and splash differently on impact. You can turn on lightning to light up the screen and make the rain feel like a downpour. |
-| **Leaves** | This effect captures the feeling of a gust of wind catching you under a Japanese cherry tree in bloom, under an ordinary tree in summer, or on a walk through the autumn woods. The leaves gather in dense piles that are fun to kick around with the cursor! |
-| **Halloween** | This mode was made especially for Halloween to capture the holiday’s unique atmosphere. It comes with all the familiar trappings. Candy falls from the sky, and spiders can lower themselves on threads. If you don’t like spiders, click a thread to cut it or turn the spiders off entirely. |
+| **Snow** | Snow falls fairly slowly, and the wind and cursor movement have a strong effect on it. The snowflakes are made in different shapes so it isn’t as boring. Snow piles up into uneven drifts and falls beautifully down from the windows. |
+| **Rain** | A rain simulation with different settings. The drops don’t splash the same way as snow and have a shorter fall time. In addition, you can turn on lightning that will create the sensation of a downpour and light up the screen. |
+| **Leaves** | The effect lets you experience the atmosphere of being under a tree during a gust of wind, whether it’s a sakura tree, an ordinary tree in summer, or a hike in an autumn forest. The leaves gather into dense piles that you can have fun kicking around with the cursor! |
+| **Halloween** | The mode was made specifically for Halloween to create a special atmosphere. So it has all the main trappings — candy falls from the sky, and spiders can even come down too. If you don’t like spiders, you can cut their thread by clicking with the cursor or disable them altogether. |
 
 ### Shared controls
 
@@ -177,7 +173,7 @@ licenses/    Third-party runtime notices
 
 **[flipkips](https://github.com/flipkips)** created **[LayerSnow / desktop-snow-overlay](https://github.com/flipkips/desktop-snow-overlay)**, which provides the original snow effect and the Windows overlay, window detection, tray and installation foundation.
 
-I developed the other three effects, ran tests and simulations, fixed the main bugs, and optimized the app’s performance. I also brought all four effects together in one app.
+The other three effects were developed by me, tests and simulations were run, the main bugs were fixed, and the optimization was improved. I also combined all four effects into one application.
 
 The original attribution and copyright notices are retained. The project is distributed under the **[MIT License](LICENSE)**; additional MinGW-w64 and GCC runtime notices are in [`licenses/`](licenses/). Pixel asset generation prompts and preparation sources are included with the assets.
 
