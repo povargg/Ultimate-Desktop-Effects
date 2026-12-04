@@ -4,7 +4,7 @@
 
 # Ultimate Desktop Effects
 
-**Снег, дождь, листья и Хеллоуин на рабочем столе Windows.**
+**красивые эффекты для рабочего стола**
 
 [**Скачать для Windows**](https://github.com/povargg/Ultimate-Desktop-Effects/releases/latest/download/Ultimate-Desktop-Effects-x64.exe) · [**Портативная версия**](https://github.com/povargg/Ultimate-Desktop-Effects/releases/latest/download/Ultimate-Desktop-Effects-Portable.exe) · [**Все релизы**](https://github.com/povargg/Ultimate-Desktop-Effects/releases)
 

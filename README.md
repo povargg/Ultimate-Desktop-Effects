@@ -4,7 +4,7 @@
 
 # Ultimate Desktop Effects
 
-**Snow, rain, falling leaves, and Halloween effects for the Windows desktop.**
+**beautiful desktop effects**
 
 [**Download for Windows**](https://github.com/povargg/Ultimate-Desktop-Effects/releases/latest/download/Ultimate-Desktop-Effects-x64.exe) · [**Portable version**](https://github.com/povargg/Ultimate-Desktop-Effects/releases/latest/download/Ultimate-Desktop-Effects-Portable.exe) · [**All releases**](https://github.com/povargg/Ultimate-Desktop-Effects/releases)
 
