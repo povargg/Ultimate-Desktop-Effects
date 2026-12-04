@@ -16,11 +16,13 @@ Created by **[povargg](https://github.com/povargg)**, building on **[flipkips’
 
 </div>
 
-## What you can do
+## Brief description
 
-Snow settles on your windows, rain collects along the taskbar, and pixel leaves drift across the screen. In Halloween mode, sweets fall and spiders come down on threads. You can switch between all four effects from the settings window or tray menu.
+This app was made to dress up your desktop a little and set the right mood. You can match the effects to your wallpaper or pick one to suit the occasion.
 
-Each effect keeps its own settings. If you switch away, the scene pauses where it is, right down to the particles and piles. Switch back and it picks up where it stopped. Only the selected effect runs and draws.
+You can fine-tune four effects to your liking. Choose from snow, rain, falling leaves, and Halloween decorations. All four effects simulate how particles fall and collect along the top edges of windows and on the taskbar. You can shake those piles loose with the mouse cursor. :)
+
+Have fun! See below for more details and examples.
 
 | Snow | Rain |
 | :---: | :---: |
@@ -30,14 +32,14 @@ Each effect keeps its own settings. If you switch away, the scene pauses where i
 | :---: | :---: |
 | <img src="docs/figures/desktop-leaves.webp" alt="Leaves drifting across a sunny desktop" width="380"> | <img src="docs/figures/desktop-halloween.webp" alt="Pixel sweets and hanging spiders over a sunset desktop" width="380"> |
 
-## Four effects
+## Effects in detail
 
-| Effect | What it does |
+| Effect | Effect description |
 | --- | --- |
-| **Snow** | Soft flakes and four crystal shapes make up the snowfall. Wind and gusts move it around, and drifts on windows and the taskbar can melt or slide off in clumps. There are four snowfall presets. |
-| **Rain** | Drops splash and collect into pools with waves, then evaporate. You can turn on lightning, adjust its branches and brightness, and toggle the screen flash on its own. |
-| **Leaves** | Pick pink sakura petals, green spring and summer leaves, or yellow, orange, and red autumn leaves. Each type has four pixel variants that sway, tumble, and pile up on top of each other. |
-| **Halloween** | There are six pixel sweets and four types of spiders. You can show just sweets, just spiders, or both. Spiders come down on threads, sometimes pause partway, and have an equal chance to climb back up or drop. **Click a visible thread to cut it.** |
+| **Snow** | Snow falls fairly slowly, and the wind and cursor movement have a strong effect on it. The snowflakes come in different shapes to give the snowfall some variety. Snow gathers in uneven drifts and cascades beautifully down from windows. |
+| **Rain** | The rain simulation has several settings. Drops fall faster than snowflakes and splash differently on impact. You can turn on lightning to light up the screen and make the rain feel like a downpour. |
+| **Leaves** | This effect captures the feeling of a gust of wind catching you under a Japanese cherry tree in bloom, under an ordinary tree in summer, or on a walk through the autumn woods. The leaves gather in dense piles that are fun to kick around with the cursor! |
+| **Halloween** | This mode was made especially for Halloween to capture the holiday’s unique atmosphere. It comes with all the familiar trappings. Candy falls from the sky, and spiders can lower themselves on threads. If you don’t like spiders, click a thread to cut it or turn the spiders off entirely. |
 
 ### Shared controls
 
@@ -49,8 +51,6 @@ Each effect keeps its own settings. If you switch away, the scene pauses where i
 - Support multiple monitors and per-monitor display scaling.
 - Optional Windows autostart and light/dark settings windows.
 - **Five interface languages:** English, Deutsch, Русский, Українська and Română.
-
-The leaves and Halloween sprites are native **16×16 pixel art**. Settled sprites retain their full visible face and overlap using compact collision footprints, producing a dense, slightly uneven layer.
 
 ## Download
 
@@ -177,7 +177,7 @@ licenses/    Third-party runtime notices
 
 **[flipkips](https://github.com/flipkips)** created **[LayerSnow / desktop-snow-overlay](https://github.com/flipkips/desktop-snow-overlay)**, which provides the original snow effect and the Windows overlay, window detection, tray and installation foundation.
 
-**[povargg](https://github.com/povargg)** developed the rain, pixel leaves and Halloween adaptations and combined them into Ultimate Desktop Effects.
+I developed the other three effects, ran tests and simulations, fixed the main bugs, and optimized the app’s performance. I also brought all four effects together in one app.
 
 The original attribution and copyright notices are retained. The project is distributed under the **[MIT License](LICENSE)**; additional MinGW-w64 and GCC runtime notices are in [`licenses/`](licenses/). Pixel asset generation prompts and preparation sources are included with the assets.
 
